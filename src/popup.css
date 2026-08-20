@@ -1,0 +1,27 @@
+:root {
+  color: #171717;
+  background: #fffdf8;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body { margin: 0; width: 320px; }
+main { padding: 22px; }
+.eyebrow { color: #cc5b42; font-size: 11px; font-weight: 800; letter-spacing: .12em; margin: 0 0 10px; }
+h1 { font-size: 22px; letter-spacing: -.03em; line-height: 1.15; margin: 0 0 12px; }
+.status, .hint, .quota { color: #626262; font-size: 13px; line-height: 1.45; }
+.quota { color: #8e3a28; font-weight: 700; min-height: 18px; }
+.hint { margin: 18px 0 14px; }
+button { background: #171717; border: 0; border-radius: 9px; color: #fff; cursor: pointer; font: inherit; font-weight: 700; margin-top: 10px; padding: 12px; width: 100%; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+button.secondary { background: transparent; border: 1px solid #d8d2c9; color: #171717; }
+a { color: #8e3a28; font-size: 12px; }
+input, select { border: 1px solid #d8d2c9; border-radius: 8px; box-sizing: border-box; font: inherit; margin: 6px 0 14px; padding: 10px; width: 100%; }
+label { display: block; font-size: 13px; font-weight: 700; }
+.brief { background: #f6efe5; border-radius: 10px; margin-top: 16px; padding: 14px; }
+.brief h2 { font-size: 15px; margin: 0 0 7px; }
+.brief h3 { font-size: 13px; margin: 14px 0 5px; }
+.brief p, .brief li { font-size: 12px; line-height: 1.45; }
+.brief p { margin: 0; }
+.brief ul { margin: 4px 0; padding-left: 18px; }
+.field-help { color: #626262; font-size: 12px; line-height: 1.4; margin: -8px 0 14px; }
+.byok-only[hidden], .hosted-only[hidden] { display: none; }

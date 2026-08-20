@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Sensei Learn</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">YOUTUBE SENSEI</p>
+      <h1>Make this video a learning session.</h1>
+      <p id="video-status" class="status">Checking the current tab…</p>
+      <button id="generate-button" type="button" disabled>Generate learning brief</button>
+      <p id="quota-status" class="quota"></p>
+      <section id="brief" class="brief" hidden></section>
+      <button id="learn-button" class="secondary" type="button" disabled>Open full Learn</button>
+      <button id="copy-button" class="secondary" type="button" disabled>Copy video URL</button>
+      <p class="hint">Hosted mode includes 3 learning briefs per day after email sign-in. Bring-your-own-key mode uses your own RapidAPI and model account.</p>
+      <a href="#" id="settings-link">Extension settings</a>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

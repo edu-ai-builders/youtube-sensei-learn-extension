@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">How the extension routes a YouTube video into learning</title>
+  <desc id="desc">A system map showing a YouTube watch page feeding a Chrome extension, then either a hosted YouTube Sensei backend or user-supplied API keys, and finally a learning brief and saved path.</desc>
+  <rect width="1200" height="360" rx="28" fill="#1c1a18"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
+    <text x="60" y="67" font-size="16" font-weight="700" letter-spacing="2.5" fill="#f0c4b6">ARCHITECTURE AT A GLANCE</text>
+    <text x="60" y="110" font-size="32" font-weight="750" fill="#fffaf1">One YouTube context. Two paths to a learning brief.</text>
+    <g transform="translate(60 156)">
+      <rect width="205" height="134" rx="18" fill="#332e2a"/>
+      <rect x="20" y="22" width="74" height="47" rx="8" fill="#5d554d"/>
+      <path d="M50 32l25 14-25 14z" fill="#f0c4b6"/>
+      <text x="20" y="98" font-size="20" font-weight="700" fill="#fffaf1">YouTube watch page</text>
+      <text x="20" y="119" font-size="16" fill="#d7cec3">Canonical video URL</text>
+    </g>
+    <path d="M277 223h75" stroke="#cf6148" stroke-width="4" stroke-linecap="round"/>
+    <path d="M344 215l11 8-11 8" fill="none" stroke="#cf6148" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(368 156)">
+      <rect width="224" height="134" rx="18" fill="#f3e6d4"/>
+      <text x="22" y="41" font-size="20" font-weight="750" fill="#1c1a18">Chrome extension</text>
+      <text x="22" y="68" font-size="16" fill="#5e5a55">Context · settings · brief UI</text>
+      <path d="M22 92h180" stroke="#cf6148" stroke-width="3" stroke-linecap="round"/>
+      <text x="22" y="117" font-size="15" font-weight="700" fill="#a94e3a">THE MOMENT OF LEARNING</text>
+    </g>
+    <path d="M604 202h47M604 242h47" stroke="#cf6148" stroke-width="4" stroke-linecap="round"/>
+    <path d="M643 194l11 8-11 8M643 234l11 8-11 8" fill="none" stroke="#cf6148" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(664 140)">
+      <rect width="220" height="72" rx="16" fill="#cf6148"/>
+      <text x="20" y="31" font-size="19" font-weight="750" fill="#fffaf1">Hosted path</text>
+      <text x="20" y="54" font-size="15" fill="#fff1e8">Email login · 3 briefs/day</text>
+      <rect y="92" width="220" height="72" rx="16" fill="#332e2a"/>
+      <text x="20" y="123" font-size="19" font-weight="750" fill="#fffaf1">Bring your own key</text>
+      <text x="20" y="146" font-size="15" fill="#d7cec3">RapidAPI + OpenAI / DeepSeek</text>
+    </g>
+    <path d="M897 177h52M897 269h52" stroke="#cf6148" stroke-width="4" stroke-linecap="round"/>
+    <path d="M941 169l11 8-11 8M941 261l11 8-11 8" fill="none" stroke="#cf6148" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(964 156)">
+      <rect width="176" height="134" rx="18" fill="#f3e6d4"/>
+      <text x="18" y="42" font-size="20" font-weight="750" fill="#1c1a18">Learning brief</text>
+      <text x="18" y="70" font-size="16" fill="#5e5a55">Focus · language</text>
+      <text x="18" y="92" font-size="16" fill="#5e5a55">practice · next step</text>
+      <text x="18" y="119" font-size="14" font-weight="750" fill="#a94e3a">OPEN FULL LEARN →</text>
+    </g>
+  </g>
+</svg>

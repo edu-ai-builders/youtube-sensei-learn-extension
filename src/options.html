@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Sensei Learn – Settings</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">YOUTUBE SENSEI</p>
+      <h1>Extension settings</h1>
+      <label for="mode">How should learning briefs run?</label>
+      <select id="mode">
+        <option value="hosted">YouTube Sensei hosted — email login, 3 per day</option>
+        <option value="openai">My RapidAPI + OpenAI key</option>
+        <option value="deepseek">My RapidAPI + DeepSeek key</option>
+      </select>
+      <label for="learn-base-url">Learn page URL</label>
+      <input id="learn-base-url" type="url" aria-describedby="help" />
+      <p id="help" class="hint">Use the production Learn page, for example <code>https://your-domain.com/learn</code>.</p>
+      <section class="hosted-only" id="hosted-settings">
+        <label for="hosted-api-base-url">YouTube Sensei API base URL</label>
+        <input id="hosted-api-base-url" type="url" />
+        <button id="sign-in-button" type="button" class="secondary">Sign in with email</button>
+        <button id="sign-out-button" type="button" class="secondary">Sign out</button>
+      </section>
+      <section class="byok-only" id="byok-settings">
+        <label for="rapid-api-url">RapidAPI transcript URL template</label>
+        <input id="rapid-api-url" type="url" placeholder="https://YOUR-API.p.rapidapi.com/transcript?video_id={videoId}" />
+        <p class="field-help">Copy the endpoint from your RapidAPI plan. Use <code>{videoId}</code> and/or <code>{videoUrl}</code> where the provider expects them.</p>
+        <label for="rapid-api-key">RapidAPI key</label>
+        <input id="rapid-api-key" type="password" autocomplete="off" />
+        <label for="openai-api-key">OpenAI API key</label>
+        <input id="openai-api-key" type="password" autocomplete="off" />
+        <label for="openai-model">OpenAI model</label>
+        <input id="openai-model" type="text" />
+        <label for="deepseek-api-key">DeepSeek API key</label>
+        <input id="deepseek-api-key" type="password" autocomplete="off" />
+        <label for="deepseek-model">DeepSeek model</label>
+        <input id="deepseek-model" type="text" />
+      </section>
+      <button id="save-button" type="button">Save</button>
+      <p id="save-status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

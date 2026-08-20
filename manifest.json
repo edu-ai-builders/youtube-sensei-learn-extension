@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Sensei Learn",
+  "version": "0.2.0",
+  "description": "Generate a learning brief for the YouTube video you are watching.",
+  "permissions": ["storage", "tabs", "identity"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://youtube.com/*",
+    "https://*.p.rapidapi.com/*",
+    "https://api.openai.com/*",
+    "https://api.deepseek.com/*",
+    "https://youtube-sensei.com/*"
+  ],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "Learn with YouTube Sensei",
+    "default_popup": "src/popup.html"
+  },
+  "options_page": "src/options.html"
+}
